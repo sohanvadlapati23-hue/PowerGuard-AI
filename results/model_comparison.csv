@@ -1,0 +1,4 @@
+Model,Test Accuracy (%)
+Custom 1D CNN,88.27
+CNN with Noise Augmentation,78.24
+MobileNetV2,44.78
