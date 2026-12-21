@@ -77,3 +77,35 @@ MIT License
 
 ## Publication
 DOI: https://doi.org/10.5281/zenodo.25502917
+
+
+## Additional Experiments
+
+### 1. Data Augmentation
+Gaussian noise augmentation was applied during CNN training.
+
+- Original CNN accuracy: 88.27%
+- Augmented CNN accuracy: 78.24%
+
+### 2. Transfer Learning
+MobileNetV2 pretrained on ImageNet was tested using spectrogram representations of the power-quality signals.
+
+- MobileNetV2 test accuracy: 44.78%
+
+### 3. Model Comparison
+
+| Model | Test Accuracy |
+|---|---:|
+| Custom 1D CNN | 88.27% |
+| CNN with Noise Augmentation | 78.24% |
+| MobileNetV2 | 44.78% |
+
+The custom 1D CNN achieved the highest test accuracy.
+
+### Additional Figures
+- `results/graphs/accuracy_curve.png`
+- `results/graphs/loss_curve.png`
+- `results/graphs/mobilenet_accuracy.png`
+- `results/graphs/mobilenet_loss.png`
+- `results/graphs/model_comparison.png`
+- `results/confusion_matrices/mobilenet_confusion_matrix.png`
