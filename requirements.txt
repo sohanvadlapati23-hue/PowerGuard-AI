@@ -1,0 +1,11 @@
+tensorflow==2.20.0
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+PyWavelets
+Pillow
+streamlit
+h5py
