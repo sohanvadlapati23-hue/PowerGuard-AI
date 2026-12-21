@@ -74,3 +74,6 @@ python -m streamlit run frontend/app.py
 
 ## License
 MIT License
+
+## Publication
+DOI: https://doi.org/10.5281/zenodo.25502917
